@@ -1,0 +1,3 @@
+Claire Lee
+100882058
+Git repository created from AWS EC2 instance
